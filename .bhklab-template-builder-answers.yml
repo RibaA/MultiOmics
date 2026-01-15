@@ -1,0 +1,14 @@
+# Changes here will be overwritten by Copier
+_commit: 0.14.2
+_src_path: gh:bhklab/bhklab-project-template
+author_email: bhklab.farnooshabbasaghababazadeh@gmail.com
+author_full_name: Farnoosh Abbas Aghababazadeh
+github_username: RibaA
+has_additional_authors: false
+project_description: This project integrates multiple omics datasets using standardized
+    pipelines to enable harmonized analysis and biological insight.
+project_name: MultiOmics
+project_slug: multiomics
+publish_to_github: false
+python_version: '3.12'
+repo_location: RibaA
